@@ -3,5 +3,5 @@
 This is my first GitHub repository created in ICT Lab. 
 ## Student Info 
 - Name: Muhammad Saad Raza 
-- Program: BSIT 
+- Program: BS-CE 
 - Date: October, 2025
